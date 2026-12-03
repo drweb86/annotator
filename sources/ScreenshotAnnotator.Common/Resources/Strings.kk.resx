@@ -204,6 +204,10 @@
     <value>Жүйемен бірге іске қосу</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Үшінші тарап хабарламалары</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Веб-сайт</value>
   </data>
@@ -236,6 +240,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows жүйесіндегі кірістірілген OCR мәтінді өткізіп алуы мүмкін. Screenshot Annotator мәтінді жиі жақсырақ шығаратын Tesseract OCR-ді де қолдайды. Мұнда пайдалану үшін Tesseract-ты қолмен орнатыңыз.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Шолу...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Жобалар қалтасын таңдау</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Жобалар қалтасы</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Қалпына келтіру</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Параметрлер</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Жобалар</value>

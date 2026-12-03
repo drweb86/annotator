@@ -204,6 +204,10 @@
     <value>เริ่มพร้อมระบบ</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>ประกาศเกี่ยวกับบุคคลที่สาม</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>เว็บไซต์</value>
   </data>
@@ -236,6 +240,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>OCR ในตัวของ Windows อาจพลาดข้อความบางส่วน Screenshot Annotator ยังรองรับ Tesseract OCR ซึ่งมักดึงข้อความได้ดีกว่า ติดตั้ง Tesseract ด้วยตนเองเพื่อใช้งานที่นี่</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>เรียกดู...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>เลือกโฟลเดอร์โปรเจ็กต์</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>โฟลเดอร์โปรเจ็กต์</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>รีเซ็ต</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>ตัวเลือก</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>โปรเจกต์</value>

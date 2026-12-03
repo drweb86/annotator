@@ -204,6 +204,10 @@ Wybierz jedną z opcji:
     <value>Uruchamiaj wraz z systemem</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Informacje o podmiotach trzecich</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Strona internetowa</value>
   </data>
@@ -236,6 +240,26 @@ Wybierz jedną z opcji:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Wbudowany OCR systemu Windows może pomijać tekst. Screenshot Annotator obsługuje także Tesseract OCR, który często lepiej wyodrębnia tekst. Zainstaluj Tesseract ręcznie, aby używać go tutaj.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Przeglądaj...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Wybierz folder projektów</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Folder projektów</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Resetuj</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Opcje</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Projekty</value>

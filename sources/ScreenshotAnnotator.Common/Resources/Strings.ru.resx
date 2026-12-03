@@ -240,6 +240,10 @@
     <value>Запускать вместе с системой</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Уведомления о сторонних компонентах</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Веб-сайт</value>
     <comment>Website menu label</comment>
@@ -273,6 +277,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Встроенный OCR Windows может пропускать текст. Screenshot Annotator также поддерживает Tesseract OCR, который часто лучше извлекает текст. Установите Tesseract вручную, чтобы использовать его здесь.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Обзор...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Выбор папки проектов</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Папка проектов</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Сбросить</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Параметры</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Проекты</value>

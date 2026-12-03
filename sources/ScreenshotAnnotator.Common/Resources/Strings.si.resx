@@ -204,6 +204,10 @@
     <value>පද්ධතිය සමඟ ආරම්භ කරන්න</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>තෙවන පාර්ශ්ව දැන්වීම්</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>වෙබ් අඩවිය</value>
   </data>
@@ -236,6 +240,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows හි ඇති OCR සමහර පෙළ අතහැරිය හැක. Screenshot Annotator බොහෝවිට පෙළ වඩා හොඳින් උපුටාගන්නා Tesseract OCR ද සහාය දක්වයි. මෙහි භාවිතා කිරීමට Tesseract අතින් ස්ථාපනය කරන්න.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>බ්‍රවුස්...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>ව්‍යාපෘති බහාලුම තෝරන්න</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>ව්‍යාපෘති බහාලුම</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>යළි සකසන්න</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>විකල්ප</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>ව්‍යාපෘති</value>

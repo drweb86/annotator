@@ -201,6 +201,10 @@
     <value>সিস্টেমের সাথে চালু করুন</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>তৃতীয় পক্ষের নোটিশ</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>ওয়েবসাইট</value>
   </data>
@@ -233,6 +237,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows-এর বিল্ট-ইন OCR কিছু লেখা মিস করতে পারে। Screenshot Annotator Tesseract OCR-ও সমর্থন করে, যা প্রায়ই আরও ভালোভাবে লেখা বের করে। এখানে ব্যবহার করতে Tesseract ম্যানুয়ালি ইনস্টল করুন।</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>ব্রাউজ করুন...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>প্রকল্পের ফোল্ডার নির্বাচন করুন</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>প্রকল্পের ফোল্ডার</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>রিসেট</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>বিকল্প</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>প্রজেক্ট</value>

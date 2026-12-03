@@ -73,7 +73,7 @@ public partial class MainWindow : Window
                     SetupSelectorFloatingButtons(editorCanvas, overlayCanvas, viewModel);
 
                     var hotkeyService = AllServices.GlobalHotkeyService;
-                    hotkeyService.Enabled = viewModel.EnablePrintScreenHotkey;
+                    hotkeyService.Enabled = AllServices.ApplicationSettings.Settings.EnablePrintScreenHotkey;
                     hotkeyService.PrintScreenPressed += async () =>
                         await viewModel.TakeScreenshotCommand.ExecuteAsync(null);
                     hotkeyService.Start();
@@ -266,7 +266,7 @@ public partial class MainWindow : Window
         }
         else if (e.Key == Key.PrintScreen && !AllServices.GlobalHotkeyService.IsRunning)
         {
-            if (viewModel.EnablePrintScreenHotkey)
+            if (AllServices.ApplicationSettings.Settings.EnablePrintScreenHotkey)
             {
                 await viewModel.TakeScreenshotCommand.ExecuteAsync(null);
                 e.Handled = true;

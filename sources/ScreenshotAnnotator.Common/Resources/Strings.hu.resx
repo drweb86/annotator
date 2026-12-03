@@ -204,6 +204,10 @@ Kérjük, tegye az alábbiak egyikét:
     <value>Indítás a rendszerrel</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Harmadik felek közleményei</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Weboldal</value>
   </data>
@@ -236,6 +240,26 @@ Kérjük, tegye az alábbiak egyikét:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>A Windows beépített OCR-je kihagyhat szöveget. A Screenshot Annotator a Tesseract OCR-t is támogatja, amely gyakran jobb szövegkinyerést ad. A használatához telepítse kézzel a Tesseractot.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Tallózás...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Projektek mappájának kiválasztása</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Projektek mappája</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Visszaállítás</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Beállítások</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Projektek</value>

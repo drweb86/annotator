@@ -1,0 +1,90 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="using:ScreenshotAnnotator.ViewModels"
+        xmlns:local="using:ScreenshotAnnotator.Markup"
+        mc:Ignorable="d" d:DesignWidth="560" d:DesignHeight="280"
+        x:Class="ScreenshotAnnotator.Views.OptionsWindow"
+        x:DataType="vm:OptionsViewModel"
+        Title="{local:Localize Options_Title}"
+        Width="560" Height="280"
+        MinWidth="460" MinHeight="240"
+        SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        Background="#1E1E1E">
+
+  <Design.DataContext>
+    <vm:OptionsViewModel />
+  </Design.DataContext>
+
+  <Window.Styles>
+    <Style Selector="TextBlock">
+      <Setter Property="Foreground" Value="#E6E6E6"/>
+      <Setter Property="FontSize" Value="13"/>
+    </Style>
+    <Style Selector="TextBox">
+      <Setter Property="Background" Value="#2D2D30"/>
+      <Setter Property="Foreground" Value="#E6E6E6"/>
+      <Setter Property="BorderBrush" Value="#555"/>
+    </Style>
+    <Style Selector="CheckBox">
+      <Setter Property="Foreground" Value="#E6E6E6"/>
+    </Style>
+    <Style Selector="Button.primary">
+      <Setter Property="Background" Value="#0078D4"/>
+      <Setter Property="Foreground" Value="White"/>
+      <Setter Property="Padding" Value="16,6"/>
+      <Setter Property="CornerRadius" Value="4"/>
+      <Setter Property="FontSize" Value="13"/>
+    </Style>
+    <Style Selector="Button.primary:pointerover /template/ ContentPresenter">
+      <Setter Property="Background" Value="#005FA3"/>
+    </Style>
+    <Style Selector="Button.close">
+      <Setter Property="Background" Value="#3C3C3C"/>
+      <Setter Property="Foreground" Value="#E6E6E6"/>
+      <Setter Property="Padding" Value="16,6"/>
+      <Setter Property="CornerRadius" Value="4"/>
+    </Style>
+  </Window.Styles>
+
+  <Grid RowDefinitions="*,Auto" Margin="16">
+    <StackPanel Spacing="16">
+      <StackPanel Spacing="6">
+        <TextBlock Text="{local:Localize Options_ProjectsFolder}"/>
+        <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+          <TextBox Grid.Column="0"
+                   Text="{Binding ProjectsFolder}"
+                   IsReadOnly="True"/>
+          <Button Grid.Column="1"
+                  Classes="primary"
+                  Content="{local:Localize Options_Browse}"
+                  Command="{Binding BrowseProjectsFolderCommand}"/>
+          <Button Grid.Column="2"
+                  Classes="close"
+                  Content="{local:Localize Options_Reset}"
+                  Command="{Binding ResetProjectsFolderCommand}"
+                  IsVisible="{Binding HasCustomProjectsFolder}"/>
+        </Grid>
+      </StackPanel>
+
+      <CheckBox Content="{local:Localize Menu_EnablePrintScreenHotkey}"
+                IsChecked="{Binding EnablePrintScreenHotkey, Mode=TwoWay}"/>
+      <CheckBox Content="{local:Localize Menu_StartWithSystem}"
+                IsChecked="{Binding StartWithSystem, Mode=TwoWay}"
+                IsVisible="{Binding StartWithSystemSupported}"/>
+    </StackPanel>
+
+    <Border Grid.Row="1"
+            BorderBrush="#444"
+            BorderThickness="0,1,0,0"
+            Padding="0,12,0,0"
+            Margin="0,12,0,0">
+      <Button Classes="close"
+              Content="{local:Localize Button_OK}"
+              Click="OnCloseClick"
+              HorizontalAlignment="Right"/>
+    </Border>
+  </Grid>
+</Window>

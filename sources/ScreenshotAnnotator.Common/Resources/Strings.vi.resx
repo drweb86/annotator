@@ -204,6 +204,10 @@ Vui lòng:
     <value>Khởi động cùng hệ thống</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Thông báo bên thứ ba</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Trang web</value>
   </data>
@@ -236,6 +240,26 @@ Vui lòng:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>OCR tích hợp của Windows có thể bỏ sót văn bản. Screenshot Annotator cũng hỗ trợ Tesseract OCR, thường trích xuất văn bản tốt hơn. Hãy cài đặt Tesseract thủ công để sử dụng tại đây.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Duyệt...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Chọn thư mục dự án</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Thư mục dự án</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Đặt lại</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Tùy chọn</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Dự án</value>

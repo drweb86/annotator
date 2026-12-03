@@ -204,6 +204,10 @@
     <value>הפעלה עם המערכת</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>הודעות צד שלישי</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>אתר אינטרנט</value>
   </data>
@@ -236,6 +240,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>ה-OCR המובנה של Windows עלול לפספס טקסט. Screenshot Annotator תומך גם ב-Tesseract OCR, שלעתים קרובות מחלץ טקסט טוב יותר. התקן את Tesseract ידנית כדי להשתמש בו כאן.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>עיון...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>בחירת תיקיית פרויקטים</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>תיקיית פרויקטים</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>איפוס</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>אפשרויות</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>פרויקטים</value>

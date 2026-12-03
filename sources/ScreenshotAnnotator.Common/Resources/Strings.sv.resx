@@ -204,6 +204,10 @@ Gör något av följande:
     <value>Starta med systemet</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Meddelanden om tredje part</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Webbplats</value>
   </data>
@@ -236,6 +240,26 @@ Gör något av följande:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows inbyggda OCR kan missa text. Screenshot Annotator stöder även Tesseract OCR, som ofta extraherar text bättre. Installera Tesseract manuellt för att använda det här.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Bläddra...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Välj projektmapp</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Projektmapp</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Återställ</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Alternativ</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Projekt</value>

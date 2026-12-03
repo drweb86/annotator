@@ -79,4 +79,33 @@ public class ApplicationSettingsTests
         Assert.True(settings.Settings.IsFileBrowserVisible);
         Assert.Equal(0x64FFFF00u, settings.Settings.SelectedHighlighterColorArgb);
     }
+
+    [Fact]
+    public void Load_missing_projects_folder_stays_null()
+    {
+        var fs = new FakeFileSystem();
+        fs.EnsureDirectoryExists(SettingsDirectoryPath);
+        fs.WriteAllText(SettingsFilePath, """
+            {
+              "IsFileBrowserVisible": true
+            }
+            """);
+
+        var settings = new ApplicationSettings(fs);
+
+        Assert.Null(settings.Settings.ProjectsFolder);
+    }
+
+    [Fact]
+    public void Save_projects_folder_round_trips()
+    {
+        var fs = new FakeFileSystem();
+        var settings = new ApplicationSettings(fs);
+        settings.Settings.ProjectsFolder = @"D:\Shots";
+        settings.Save();
+
+        var loaded = new ApplicationSettings(fs);
+
+        Assert.Equal(@"D:\Shots", loaded.Settings.ProjectsFolder);
+    }
 }

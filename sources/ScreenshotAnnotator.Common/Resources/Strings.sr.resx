@@ -204,6 +204,10 @@ Molimo uradite jedno od sledećeg:
     <value>Pokreni sa sistemom</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Обавештења о трећим странама</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Veb sajt</value>
   </data>
@@ -236,6 +240,26 @@ Molimo uradite jedno od sledećeg:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Уграђени Windows OCR може да пропусти текст. Screenshot Annotator такође подржава Tesseract OCR, који често боље издваја текст. Инсталирајте Tesseract ручно да бисте га користили овде.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Потражи...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Изаберите фасциклу пројеката</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Фасцикла пројеката</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Поништи</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Опције</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Projekti</value>

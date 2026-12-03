@@ -204,6 +204,10 @@
     <value>စနစ်နှင့်အတူ စတင်ရန်</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>ပြင်ပအဖွဲ့အစည်း အသိပေးချက်များ</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>ဝဘ်ဆိုဒ်</value>
   </data>
@@ -236,6 +240,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows တွင်ပါရှိသော OCR သည် စာသားအချို့ကို လွတ်သွားနိုင်သည်။ Screenshot Annotator သည် စာသားကို မကြာခဏ ပိုကောင်းစွာ ထုတ်ယူနိုင်သော Tesseract OCR ကိုလည်း ပံ့ပိုးထားသည်။ ဤနေရာတွင် အသုံးပြုရန် Tesseract ကို ကိုယ်တိုင် ထည့်သွင်းပါ။</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>ကြည့်ရှုရန်...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>ပရောဂျက်ဖိုင်တွဲ ရွေးပါ</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>ပရောဂျက်ဖိုင်တွဲ</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>ပြန်လည်သတ်မှတ်</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>ရွေးချယ်စရာများ</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>ပရောဂျက်များ</value>

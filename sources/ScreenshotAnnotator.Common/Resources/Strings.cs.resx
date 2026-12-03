@@ -204,6 +204,10 @@ Proveďte prosím jednu z následujících akcí:
     <value>Spouštět se systémem</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Oznámení třetích stran</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Webové stránky</value>
   </data>
@@ -236,6 +240,26 @@ Proveďte prosím jednu z následujících akcí:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Vestavěné OCR ve Windows může některý text přehlédnout. Screenshot Annotator podporuje také Tesseract OCR, který často extrahuje text lépe. Chcete-li ho zde použít, nainstalujte Tesseract ručně.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Procházet...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Vybrat složku projektů</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Složka projektů</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Obnovit</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Možnosti</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Projekty</value>

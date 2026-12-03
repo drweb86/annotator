@@ -204,6 +204,10 @@ Biko mee otu n'ime ndị a:
     <value>Malite na sistemụ</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Ọkwa ndị ọzọ</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Weebụsaịtị</value>
   </data>
@@ -236,6 +240,26 @@ Biko mee otu n'ime ndị a:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>OCR wuru n’ime Windows nwere ike ịhapụ ụfọdụ ederede. Screenshot Annotator na-akwado Tesseract OCR kwa, nke na-ewepụtakarị ederede nke ọma karịa. Wụnye Tesseract n’onwe gị iji ya ebe a.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Chọgharịa...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Họrọ folda ọrụ</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Folda ọrụ</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Tọgharịa</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Nhọrọ</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Ọrụ</value>

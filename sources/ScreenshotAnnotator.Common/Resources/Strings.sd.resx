@@ -204,6 +204,10 @@
     <value>سسٽم سان شروع ڪريو</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>ٽئين پارٽي جا نوٽيس</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>ويب سائيٽ</value>
   </data>
@@ -236,6 +240,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows ۾ ٺهيل OCR ڪڏهن ڪڏهن متن وڃائي سگهي ٿو. Screenshot Annotator Tesseract OCR کي به سپورٽ ڪري ٿو، جيڪو اڪثر متن وڌيڪ سٺو ڪڍي ٿو. هتي استعمال ڪرڻ لاءِ Tesseract هٿ سان انسٽال ڪريو.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>برائوز...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>منصوبن جو فولڊر چونڊيو</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>منصوبن جو فولڊر</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>ري سيٽ</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>اختيار</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>منصوبا</value>

@@ -454,6 +454,51 @@ namespace ScreenshotAnnotator.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Browse....
+        /// </summary>
+        public static string Options_Browse {
+            get {
+                return ResourceManager.GetString("Options_Browse", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Select projects folder.
+        /// </summary>
+        public static string Options_BrowseProjectsFolder {
+            get {
+                return ResourceManager.GetString("Options_BrowseProjectsFolder", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Projects folder.
+        /// </summary>
+        public static string Options_ProjectsFolder {
+            get {
+                return ResourceManager.GetString("Options_ProjectsFolder", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Reset.
+        /// </summary>
+        public static string Options_Reset {
+            get {
+                return ResourceManager.GetString("Options_Reset", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Options.
+        /// </summary>
+        public static string Options_Title {
+            get {
+                return ResourceManager.GetString("Options_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Third-party notices.
         /// </summary>
         public static string Menu_ThirdPartyNotices {

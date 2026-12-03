@@ -204,6 +204,10 @@ Lütfen şunlardan birini yapın:
     <value>Sistemle birlikte başlat</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Üçüncü taraf bildirimleri</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Web Sitesi</value>
   </data>
@@ -236,6 +240,26 @@ Lütfen şunlardan birini yapın:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows’un yerleşik OCR özelliği bazı metinleri kaçırabilir. Screenshot Annotator, metni çoğu zaman daha iyi çıkaran Tesseract OCR’yi de destekler. Burada kullanmak için Tesseract’i elle yükleyin.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Gözat...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Proje klasörünü seçin</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Proje klasörü</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Sıfırla</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Seçenekler</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Projeler</value>

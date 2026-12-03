@@ -1,7 +1,11 @@
-# 2026.11.21
+# 2026.12.03
 (unpublished)
 
+## New Features
+- Options window, opened from the About menu. The projects folder can be changed there, and the Print Screen hotkey and start-with-system options moved into it.
+
 ## Changes
+- Avalonia 12.2.1. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.1 is built against.
 - SharpHook 8.0.3, which bundles libuiohook 2.0.3.
 
 ## Bug Fixes

@@ -463,7 +463,7 @@ public partial class ImageEditorViewModel : ViewModelBase, IProjectUi
         AllServices.ApplicationEvents.OnOpenProject += OnOpenProject;
         InitializeShapeTools();
         if (_settings.Settings.StartWithSystem)
-            _ = ApplyStartWithSystemAsync(true);
+            _ = OptionsViewModel.ApplyStartWithSystemAsync(true);
     }
 
     private void InitializeShapeTools()
@@ -872,51 +872,16 @@ public partial class ImageEditorViewModel : ViewModelBase, IProjectUi
         await new Views.ThirdPartyNoticesWindow().ShowDialog(_mainWindow);
     }
 
-    public bool EnablePrintScreenHotkey
+    [RelayCommand]
+    private async Task OpenOptions()
     {
-        get => _settings.Settings.EnablePrintScreenHotkey;
-        set
+        if (_mainWindow is null)
+            return;
+        var window = new Views.OptionsWindow
         {
-            _settings.Settings.EnablePrintScreenHotkey = value;
-            _settings.Save();
-            AllServices.GlobalHotkeyService.Enabled = value;
-            OnPropertyChanged();
-        }
-    }
-
-    public bool StartWithSystemSupported => StartupWithSystemService.IsSupported;
-
-    public bool StartWithSystem
-    {
-        get => _settings.Settings.StartWithSystem;
-        set
-        {
-            if (_settings.Settings.StartWithSystem == value)
-                return;
-            _settings.Settings.StartWithSystem = value;
-            _settings.Save();
-            OnPropertyChanged();
-            _ = ApplyStartWithSystemAsync(value);
-        }
-    }
-
-    private async Task ApplyStartWithSystemAsync(bool enabled)
-    {
-        try
-        {
-            await StartupWithSystemService.SetEnabledAsync(enabled);
-            var actual = await StartupWithSystemService.GetEnabledAsync();
-            if (actual == _settings.Settings.StartWithSystem)
-                return;
-
-            _settings.Settings.StartWithSystem = actual;
-            _settings.Save();
-            OnPropertyChanged(nameof(StartWithSystem));
-        }
-        catch (Exception ex)
-        {
-            Logger.Warn(ex, "Failed to update start-with-system.");
-        }
+            DataContext = new OptionsViewModel(AllServices.ApplicationSettings, _mainWindow)
+        };
+        await window.ShowDialog(_mainWindow);
     }
 
     public void SelectShape(AnnotationShape annotationShape)

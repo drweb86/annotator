@@ -51,15 +51,7 @@
 					  <MenuItem Header="{local:Localize Menu_Privacy}" Command="{Binding OpenPrivacyCommand}" />
 					  <MenuItem Header="{local:Localize Menu_ThirdPartyNotices}" Command="{Binding OpenThirdPartyNoticesCommand}" />
 					  <Separator />
-					  <MenuItem Header="{local:Localize Menu_Options}">
-						  <MenuItem Header="{local:Localize Menu_EnablePrintScreenHotkey}"
-									IsChecked="{Binding EnablePrintScreenHotkey, Mode=TwoWay}"
-									ToggleType="CheckBox" />
-						  <MenuItem Header="{local:Localize Menu_StartWithSystem}"
-									IsChecked="{Binding StartWithSystem, Mode=TwoWay}"
-									ToggleType="CheckBox"
-									IsVisible="{Binding StartWithSystemSupported}" />
-					  </MenuItem>
+					  <MenuItem Header="{local:Localize Menu_Options}" Command="{Binding OpenOptionsCommand}" />
 				  </MenuItem.Items>
 			  </MenuItem>
 

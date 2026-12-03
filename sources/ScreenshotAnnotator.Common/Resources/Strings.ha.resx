@@ -204,6 +204,10 @@ Don Allah yi ɗaya daga cikin waɗannan:
     <value>Fara tare da tsarin</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Sanarwar wasu kamfanoni</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Yanar Gizo</value>
   </data>
@@ -236,6 +240,26 @@ Don Allah yi ɗaya daga cikin waɗannan:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>OCR na Windows da aka gina a ciki na iya rasa wasu rubutu. Screenshot Annotator kuma yana goyon bayan Tesseract OCR, wanda sau da yawa yana fitar da rubutu da kyau. Shigar da Tesseract da hannu don amfani da shi a nan.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Bincika...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Zaɓi foldar ayyuka</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Foldar ayyuka</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Sake saita</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Zaɓuɓɓuka</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Ayyuka</value>

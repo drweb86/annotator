@@ -235,19 +235,19 @@ Please either:
   </data>
   <data name="Menu_Options" xml:space="preserve">
     <value>Options</value>
-    <comment>Options submenu</comment>
+    <comment>Options menu item</comment>
   </data>
   <data name="Menu_Privacy" xml:space="preserve">
     <value>Privacy</value>
     <comment>Privacy policy menu item</comment>
   </data>
-  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
-    <value>Third-party notices</value>
-    <comment>Third-party notices menu item</comment>
-  </data>
   <data name="Menu_StartWithSystem" xml:space="preserve">
     <value>Start with system</value>
     <comment>Option to start the app when the system starts</comment>
+  </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Third-party notices</value>
+    <comment>Third-party notices menu item</comment>
   </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Web-Site</value>
@@ -293,6 +293,26 @@ You can download it from the Tesseract GitHub page.</value>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Built-in Windows OCR can miss text. Screenshot Annotator also supports Tesseract OCR, which often extracts text better. Install Tesseract manually to use it here.</value>
     <comment>Hint shown in OCR window on Windows</comment>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Browse...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Select projects folder</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Projects folder</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Reset</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Options</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Projects</value>

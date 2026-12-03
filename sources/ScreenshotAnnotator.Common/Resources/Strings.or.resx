@@ -204,6 +204,10 @@
     <value>ସିଷ୍ଟମ୍ ସହିତ ଆରମ୍ଭ କରନ୍ତୁ</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>ତୃତୀୟ ପକ୍ଷ ବିଜ୍ଞପ୍ତି</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>ୱେବ ସାଇଟ</value>
   </data>
@@ -236,6 +240,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows ରେ ଥିବା ନିର୍ମିତ OCR କିଛି ପାଠ୍ୟ ଛାଡ଼ିଦେଇପାରେ। Screenshot Annotator Tesseract OCR କୁ ମଧ୍ୟ ସମର୍ଥନ କରେ, ଯାହା ସାଧାରଣତଃ ପାଠ୍ୟକୁ ଅଧିକ ଭଲ ଭାବରେ ବାହାର କରେ। ଏଠାରେ ବ୍ୟବହାର କରିବାକୁ Tesseract କୁ ହାତେଇ ସ୍ଥାପନ କରନ୍ତୁ।</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>ବ୍ରାଉଜ୍...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>ପ୍ରକଳ୍ପ ଫୋଲଡର ଚୟନ କରନ୍ତୁ</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>ପ୍ରକଳ୍ପ ଫୋଲଡର</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>ରିସେଟ୍</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>ବିକଳ୍ପ</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>ପ୍ରୋଜେକ୍ଟ</value>

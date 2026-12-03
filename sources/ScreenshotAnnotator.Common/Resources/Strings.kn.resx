@@ -204,6 +204,10 @@
     <value>ಸಿಸ್ಟಂ ಜೊತೆ ಪ್ರಾರಂಭಿಸಿ</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>ಮೂರನೇ ವ್ಯಕ್ತಿ ಸೂಚನೆಗಳು</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>ವೆಬ್-ಸೈಟ್</value>
   </data>
@@ -236,6 +240,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows ನ ಒಳನಿರ್ಮಿತ OCR ಕೆಲವು ಪಠ್ಯವನ್ನು ತಪ್ಪಿಸಬಹುದು. Screenshot Annotator Tesseract OCR ಅನ್ನು ಸಹ ಬೆಂಬಲಿಸುತ್ತದೆ, ಇದು ಹೆಚ್ಚಾಗಿ ಪಠ್ಯವನ್ನು ಉತ್ತಮವಾಗಿ ಹೊರತೆಗೆದು ಕೊಡುತ್ತದೆ. ಇಲ್ಲಿ ಬಳಸಲು Tesseract ಅನ್ನು ಕೈಯಾರೆ ಸ್ಥಾಪಿಸಿ.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>ಬ್ರೌಸ್...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>ಪ್ರಾಜೆಕ್ಟ್ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>ಪ್ರಾಜೆಕ್ಟ್ ಫೋಲ್ಡರ್</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>ಮರುಹೊಂದಿಸಿ</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>ಆಯ್ಕೆಗಳು</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>ಯೋಜನೆಗಳು</value>

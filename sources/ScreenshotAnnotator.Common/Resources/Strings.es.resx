@@ -204,6 +204,10 @@ Por favor:
     <value>Iniciar con el sistema</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Avisos de terceros</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Sitio web</value>
   </data>
@@ -236,6 +240,26 @@ Por favor:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>El OCR integrado de Windows puede omitir texto. Screenshot Annotator también admite Tesseract OCR, que a menudo extrae texto mejor. Instale Tesseract manualmente para usarlo aquí.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Examinar...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Seleccionar carpeta de proyectos</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Carpeta de proyectos</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Restablecer</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Opciones</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Proyectos</value>

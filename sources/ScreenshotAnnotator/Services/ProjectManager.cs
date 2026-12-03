@@ -158,13 +158,19 @@ public class ProjectManager(IFileSystem fileSystem) : IProjectManager
         PickerFilter
     ];
 
-    public string ProjectsFolder 
+    public static string DefaultProjectsFolder =>
+        Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.MyPictures),
+            "ScreenshotAnnotator");
+
+    public string ProjectsFolder
     {
         get
         {
-            return Path.Combine(
-                Environment.GetFolderPath(Environment.SpecialFolder.MyPictures),
-                "ScreenshotAnnotator");
+            var configured = AllServices.ApplicationSettings.Settings.ProjectsFolder;
+            return string.IsNullOrWhiteSpace(configured)
+                ? DefaultProjectsFolder
+                : configured;
         }
     } 
 

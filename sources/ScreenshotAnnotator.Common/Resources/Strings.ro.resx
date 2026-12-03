@@ -204,6 +204,10 @@ Vă rugăm să efectuați una dintre următoarele:
     <value>Pornire odată cu sistemul</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Notificări privind terții</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Site web</value>
   </data>
@@ -236,6 +240,26 @@ Vă rugăm să efectuați una dintre următoarele:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>OCR-ul integrat din Windows poate rata text. Screenshot Annotator acceptă și Tesseract OCR, care extrage adesea textul mai bine. Instalați manual Tesseract pentru a-l folosi aici.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Răsfoire...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Selectați folderul proiectelor</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Folderul proiectelor</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Resetare</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Opțiuni</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Proiecte</value>

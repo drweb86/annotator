@@ -201,6 +201,10 @@
     <value>سسٹم کے ساتھ شروع کریں</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>فریق ثالث کے نوٹس</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>ویب سائٹ</value>
   </data>
@@ -233,6 +237,26 @@
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Windows کا بلٹ اِن OCR کچھ متن چھوڑ سکتا ہے۔ Screenshot Annotator Tesseract OCR کو بھی سپورٹ کرتا ہے، جو اکثر متن کو بہتر طور پر نکالتا ہے۔ اسے یہاں استعمال کرنے کے لیے Tesseract دستی طور پر انسٹال کریں۔</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>براؤز...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>پروجیکٹس فولڈر منتخب کریں</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>پروجیکٹس فولڈر</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>ری سیٹ</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>اختیارات</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>پروجیکٹس</value>

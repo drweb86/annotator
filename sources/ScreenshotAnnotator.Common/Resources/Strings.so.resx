@@ -204,6 +204,10 @@ Fadlan mid ka mid ah kuwan samee:
     <value>Bilow nidaamka</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Ogeysiisyada dhinacyada saddexaad</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Websaydka</value>
   </data>
@@ -236,6 +240,26 @@ Fadlan mid ka mid ah kuwan samee:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>OCR-ka ku dhex jira Windows wuu seegi karaa qoraal. Screenshot Annotator sidoo kale wuxuu taageeraa Tesseract OCR, oo inta badan si ka fiican u soo saara qoraalka. Ku rakib Tesseract gacanta si aad halkan ugu isticmaasho.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Baadh...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Dooro galka mashruucyada</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Galka mashruucyada</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>Dib u deji</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Doorashooyin</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Mashruucyada</value>

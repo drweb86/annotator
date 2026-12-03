@@ -204,6 +204,10 @@ Palihug buhata ang usa sa mosunod:
     <value>Sugdi uban sa sistema</value>
     <comment>Option to start the app when the system starts</comment>
   </data>
+  <data name="Menu_ThirdPartyNotices" xml:space="preserve">
+    <value>Mga pahibalo sa ikatulo nga partido</value>
+    <comment>Third-party notices menu item</comment>
+  </data>
   <data name="Menu_WebSite" xml:space="preserve">
     <value>Website</value>
   </data>
@@ -236,6 +240,26 @@ Palihug buhata ang usa sa mosunod:
   </data>
   <data name="Ocr_WindowsTesseractHint" xml:space="preserve">
     <value>Ang built-in nga Windows OCR mahimong dili makakuha sa pipila ka teksto. Ang Screenshot Annotator nagsuporta usab sa Tesseract OCR, nga kasagaran mas maayo mokuha og teksto. I-install ang Tesseract manually aron magamit kini dinhi.</value>
+  </data>
+  <data name="Options_Browse" xml:space="preserve">
+    <value>Browse...</value>
+    <comment>Button that opens a folder picker for the projects folder</comment>
+  </data>
+  <data name="Options_BrowseProjectsFolder" xml:space="preserve">
+    <value>Pilia ang folder sa mga proyekto</value>
+    <comment>Title of the projects folder picker</comment>
+  </data>
+  <data name="Options_ProjectsFolder" xml:space="preserve">
+    <value>Folder sa mga proyekto</value>
+    <comment>Label for the projects folder setting</comment>
+  </data>
+  <data name="Options_Reset" xml:space="preserve">
+    <value>I-reset</value>
+    <comment>Button that restores the default projects folder</comment>
+  </data>
+  <data name="Options_Title" xml:space="preserve">
+    <value>Mga kapilian</value>
+    <comment>Options window title</comment>
   </data>
   <data name="Panel_Projects" xml:space="preserve">
     <value>Mga Proyekto</value>
