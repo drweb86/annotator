@@ -10,7 +10,7 @@
     </Application.DataTemplates>
 
     <Application.Styles>
-        <FluentTheme />
+        <Fluent2Theme />
 
         <!-- Custom tooltip styling for better visibility -->
         <Style Selector="ToolTip">
