@@ -21,18 +21,18 @@ The full license texts are shipped next to this application as `libuiohook-LGPL-
 ### MIT
 
 - **.NET Runtime** 11. Copyright (c) .NET Foundation and Contributors. [https://dot.net/](https://dot.net/)
-- **Avalonia** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Desktop** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Fonts.Inter** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. The Inter typeface itself is OFL-1.1. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.FreeDesktop** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.FreeDesktop.AtSpi** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.HarfBuzz** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Native** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Remote.Protocol** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Skia** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Themes.Fluent2** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.Win32** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
-- **Avalonia.X11** 12.2.1. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Desktop** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Fonts.Inter** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. The Inter typeface itself is OFL-1.1. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.FreeDesktop** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.FreeDesktop.AtSpi** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.HarfBuzz** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Native** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Remote.Protocol** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Skia** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Themes.Fluent2** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.Win32** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
+- **Avalonia.X11** 12.2.2. Copyright 2013-2026 © The AvaloniaUI Project. [https://avaloniaui.net/](https://avaloniaui.net/)
 - **CommunityToolkit.Mvvm** 8.4.2. (c) .NET Foundation and Contributors. All rights reserved. [https://github.com/CommunityToolkit/dotnet](https://github.com/CommunityToolkit/dotnet)
 - **HarfBuzzSharp** 8.3.1.3. © Microsoft Corporation. All rights reserved. [https://go.microsoft.com/fwlink/](https://go.microsoft.com/fwlink/)
 - **HarfBuzzSharp.NativeAssets.Linux** 8.3.1.3. © Microsoft Corporation. All rights reserved.
@@ -53,9 +53,9 @@ Windows desktop builds also include **Avalonia.Angle.Windows.Natives** 2.1.27548
 
 These projects are not the Windows and Linux desktop builds.
 
-- **Avalonia.Android** 12.2.1. MIT.
-- **Avalonia.iOS** 12.2.1. MIT.
-- **Avalonia.Browser** 12.2.1. MIT.
+- **Avalonia.Android** 12.2.2. MIT.
+- **Avalonia.iOS** 12.2.2. MIT.
+- **Avalonia.Browser** 12.2.2. MIT.
 - **Xamarin.AndroidX.Core.SplashScreen** 1.2.0.3. .NET binding. Upstream AndroidX is Apache-2.0.
 
 ## BSD 3-Clause License text

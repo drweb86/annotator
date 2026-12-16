@@ -1,12 +1,13 @@
-# 2026.12.03
+# 2026.12.16
 (unpublished)
 
 ## New Features
 - Options window, opened from the About menu. The projects folder can be changed there, and the Print Screen hotkey and start-with-system options moved into it.
 
 ## Changes
-- Avalonia 12.2.1 with the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.1 is built against.
+- Avalonia 12.2.2 with the Fluent2 theme. SkiaSharp stays on 3.119.4, which is the version Avalonia 12.2.2 is built against.
 - SharpHook 8.0.3, which bundles libuiohook 2.0.3.
+- Tests: Microsoft.NET.Test.Sdk 18.13.0, xunit.runner.visualstudio 4.0.2, and xunit.v3 4.0.4.
 
 ## Bug Fixes
 - Fix icon borders.
